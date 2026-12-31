@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Likhith Mandava — Site Reliability Engineer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        <span>Likhith Mandava</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#experience">Experience</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          🌓
+        </button>
+        <a href="#contact" class="nav-cta">Get in touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="hero-glow"></div>
+      <div class="container hero-content">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span>Available · Atlanta, Georgia</span>
+        </div>
+        <h1 class="hero-title">
+          Reliability.<br>
+          <span class="gradient-text">Engineered for scale.</span>
+        </h1>
+        <p class="hero-subtitle">
+          I'm <strong>Likhith Chowdary Mandava</strong>, a Site Reliability Engineer specializing in high-availability production environments, IAM operations, cloud infrastructure, and ServiceNow automation.
+        </p>
+        <div class="hero-actions">
+          <a href="#experience" class="btn btn-primary">Explore experience</a>
+          <button id="copyEmailBtn" class="btn btn-secondary" data-email="mandavalikhith@gmail.com">Copy email</button>
+        </div>
+
+        <div class="metrics-strip">
+          <div class="metric-card spotlight">
+            <span class="metric-value" data-target="98" data-suffix="%">0%</span>
+            <span class="metric-label">SLA Adherence Rate</span>
+          </div>
+          <div class="metric-card spotlight">
+            <span class="metric-value" data-target="50" data-suffix="%">0%</span>
+            <span class="metric-label">Incident Reduction via RCA</span>
+          </div>
+          <div class="metric-card spotlight">
+            <span class="metric-value" data-target="25" data-suffix="%">0%</span>
+            <span class="metric-label">Faster SQL Execution</span>
+          </div>
+          <div class="metric-card spotlight">
+            <span class="metric-value" data-target="3" data-suffix="+">0+</span>
+            <span class="metric-label">Years Enterprise Ops</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="overview" class="section">
+      <div class="container reveal">
+        <div class="section-header">
+          <span class="eyebrow">Overview</span>
+          <h2 class="section-title">Calm under pressure. Built for uptime.</h2>
+          <p class="section-lead">
+            Results-driven Site Reliability & IT Infrastructure Engineer with a proven track record maintaining mission-critical multi-user production environments, executing root cause analysis, and automating compliance pipelines across AWS and GCP.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card bento-wide spotlight">
+            <span class="card-tag">Identity & Infrastructure</span>
+            <h3>Production Reliability at Enterprise Scale</h3>
+            <p>
+              Leading IAM operations, incident triage, legacy infrastructure decommissioning, and automated pre-cleaning pipelines supporting enterprise operations at Equifax via KR3 Information Systems.
+            </p>
+            <div class="live-console">
+              <div class="console-bar">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="console-title">prod-health.sh</span>
+              </div>
+              <pre class="console-body">
+$ status --env production  
+[OK] IAM Services ........... 99.98% uptime  
+[OK] SLA Compliance ......... 98.0% adherent  
+[OK] Automation Pipelines ... Active
+              </pre>
+            </div>
+          </div>
+
+          <div class="bento-card spotlight">
+            <span class="card-tag">Cloud Certified</span>
+            <h3>AWS Solutions Architect – Associate</h3>
+            <p>
+              Hands-on expertise across AWS (EC2, S3, IAM) and Google Cloud Platform (GKE, BigQuery, Cloud SQL, Airflow) with Terraform and Kubernetes.
+            </p>
+          </div>
+
+          <div class="bento-card spotlight">
+            <span class="card-tag">ITSM & Governance</span>
+            <h3>ServiceNow & ITIL Best Practices</h3>
+            <p>
+              Structured incident, problem, and change management backed by clear SOPs, operational runbooks, and repeatable RCA workflows.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="expertise" class="section">
+      <div class="container reveal">
+        <div class="section-header">
+          <span class="eyebrow">Expertise</span>
+          <h2 class="section-title">Precision across the stack.</h2>
+          <p class="section-lead">
+            Combining cloud infrastructure automation with structured IT service management to maintain resilient production systems.
+          </p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Skill categories">
+          <button class="tab-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="tab-btn" data-filter="cloud" role="tab" aria-selected="false">Cloud & DevOps</button>
+          <button class="tab-btn" data-filter="infra" role="tab" aria-selected="false">Infrastructure & IAM</button>
+          <button class="tab-btn" data-filter="code" role="tab" aria-selected="false">Code & ITSM</button>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card spotlight" data-category="cloud">
+            <h3>Cloud Platforms</h3>
+            <p>Enterprise cloud architecture, provisioning, and managed services deployment.</p>
+            <div class="chip-group">
+              <span class="chip">AWS EC2</span>
+              <span class="chip">AWS S3</span>
+              <span class="chip">AWS IAM</span>
+              <span class="chip">GCP</span>
+              <span class="chip">GKE</span>
+              <span class="chip">BigQuery</span>
+              <span class="chip">Cloud SQL</span>
+              <span class="chip">Airflow</span>
+            </div>
+          </div>
+
+          <div class="skill-card spotlight" data-category="infra">
+            <h3>Containers & IaC</h3>
+            <p>Declarative infrastructure management, container orchestration, and CI/CD pipelines.</p>
+            <div class="chip-group">
+              <span class="chip">Terraform</span>
+              <span class="chip">Kubernetes</span>
+              <span class="chip">Docker</span>
+              <span class="chip">Jenkins</span>
+              <span class="chip">Git</span>
+              <span class="chip">CI/CD</span>
+            </div>
+          </div>
+
+          <div class="skill-card spotlight" data-category="code">
+            <h3>Systems & Networking</h3>
+            <p>OS administration, directory services, network protocols, and security hardening.</p>
+            <div class="chip-group">
+              <span class="chip">Linux</span>
+              <span class="chip">Windows</span>
+              <span class="chip">macOS</span>
+              <span class="chip">Active Directory</span>
+              <span class="chip">TCP/IP</span>
+              <span class="chip">DNS & DHCP</span>
+              <span class="chip">SSL/TLS</span>
+            </div>
+          </div>
+
+          <div class="skill-card spotlight" data-category="code">
+            <h3>Scripting & Operations</h3>
+            <p>Automation scripting, database optimization, and ITIL-aligned service management.</p>
+            <div class="chip-group">
+              <span class="chip">Python</span>
+              <span class="chip">Bash</span>
+              <span class="chip">PowerShell</span>
+              <span class="chip">SQL</span>
+              <span class="chip">ServiceNow</span>
+              <span class="chip">ITIL & RCA</span>
+              <span class="chip">Jira</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container reveal">
+        <div class="section-header">
+          <span class="eyebrow">Experience</span>
+          <h2 class="section-title">Where impact compounds.</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-card spotlight">
+            <div class="timeline-meta">
+              <span>Apr 2025 – Present</span>
+              <span>Remote · Atlanta, GA</span>
+            </div>
+            <h3>Site Reliability Engineer / IAM Operations Analyst</h3>
+            <div class="timeline-company">KR3 Information Systems Inc. (Client: Equifax)</div>
+            <ul class="timeline-list">
+              <li>Maintain high-availability enterprise production environments and IAM infrastructure across Windows and Linux systems.</li>
+              <li>Execute end-to-end incident triage, log analysis, and Root Cause Analysis (RCA) to protect uptime during peak hours.</li>
+              <li>Led legacy Breach Services decommissioning and automated security compliance pre-cleaning pipelines.</li>
+              <li>Author SOPs, operational runbooks, and access control policies to standardize engineering workflows.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-card spotlight">
+            <div class="timeline-meta">
+              <span>Feb 2021 – Dec 2022</span>
+              <span>Hyderabad, India</span>
+            </div>
+            <h3>Associate Software & Application Support Engineer</h3>
+            <div class="timeline-company">Legato Health Technologies (Carelon Global Solutions)</div>
+            <ul class="timeline-list">
+              <li>Managed incident, problem, and change workflows in ServiceNow using ITIL best practices (95%–98% SLA adherence).</li>
+              <li>Established structured RCA processes for recurring incidents, reducing overall ticket volume by 50%.</li>
+              <li>Automated routine maintenance with Python and CI/CD pipelines and optimized SQL queries for 25% faster execution.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-card spotlight">
+            <div class="timeline-meta">
+              <span>May 2019 – Jul 2020</span>
+              <span>India</span>
+            </div>
+            <h3>Software & Web Systems Intern</h3>
+            <div class="timeline-company">Epsoft Technologies</div>
+            <ul class="timeline-list">
+              <li>Supported application testing, bug tracking, and UI improvements for enterprise claims management systems.</li>
+              <li>Built responsive web interfaces and maintained version control workflows using Git.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="credentials" class="section">
+      <div class="container reveal">
+        <div class="section-header">
+          <span class="eyebrow">Credentials</span>
+          <h2 class="section-title">Education & Certifications.</h2>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card spotlight edu-item">
+            <h3>Education</h3>
+            <p><strong>M.S. in Computer Science</strong><br>Lamar University, Beaumont, TX · December 2024</p>
+            <div class="edu-divider"></div>
+            <p><strong>B.Tech in Computer Science & Engineering</strong><br>K L University, Guntur, India · June 2017 – May 2021</p>
+          </div>
+
+          <div class="bento-card spotlight">
+            <h3>Certifications</h3>
+            <ul class="cert-list">
+              <li>AWS Certified Solutions Architect – Associate</li>
+              <li>Career Essentials in Generative AI — Microsoft & LinkedIn</li>
+              <li>Automation Anywhere Certified Advanced RPA Professional</li>
+              <li>Python Development Suite — Simplilearn</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container reveal">
+        <div class="contact-card spotlight">
+          <span class="eyebrow">Let's connect</span>
+          <h2 class="section-title">Ready to keep systems effortless.</h2>
+          <p class="section-lead">
+            Open to Site Reliability, Cloud Infrastructure, and IT Operations opportunities.
+          </p>
+          <div style="margin-top: 2rem; display: flex; flex-direction: column; gap: 1rem;">
+            <p><a href="mailto:mandavalikhith@gmail.com" style="color: var(--accent); text-decoration: none; font-weight: 500;">mandavalikhith@gmail.com</a></p>
+            <div style="display: flex; justify-content: center; gap: 1.5rem;">
+              <a href="https://www.linkedin.com/in/likhith99/" target="_blank" rel="noopener" style="color: var(--text-muted); text-decoration: none;">LinkedIn</a>
+              <a href="https://github.com/mandavalikhith-hue" target="_blank" rel="noopener" style="color: var(--text-muted); text-decoration: none;">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Likhith Chowdary Mandava</span>
+      <span>Atlanta, Georgia</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast">Email copied to clipboard</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
